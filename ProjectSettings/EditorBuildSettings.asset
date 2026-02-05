@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu/Attenzione(epilessia).unity
+    guid: fae47d6fb89b54b41bab183bd3b5b9ba
+  - enabled: 1
+    path: Assets/Scenes/Menu/VideoTRE.unity
+    guid: e13607435ce4a584f8ed9b7eb0df9ff2
+  - enabled: 1
+    path: Assets/Scenes/Menu/HomeMenu.unity
+    guid: fcb82919e3b4c874ca0c17fb5de787c4
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 1-5/Level1.unity
+    guid: a07814726ec04f04cbc5abc44f33820a
+  - enabled: 1
+    path: Assets/Scenes/Menu/InzioStoriaScene.unity
+    guid: 9e3114268156722458479966a7d42386
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 1-5/Level2.unity
+    guid: 5123984c9cb20e646a3d8de46a9d507b
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 1-5/Level3.unity
+    guid: bb59bf4f22f54b54c93e23bca986ba06
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 1-5/Level4.unity
+    guid: 96156f12aebe3a54ba7e49d217f5ebde
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 1-5/Level5.unity
+    guid: 190b97b9ac07f8543b95c06200c03025
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 6-10/Level6.unity
+    guid: bf95c00671ba7444b9aecb034db99d63
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 6-10/Level7.unity
+    guid: c6c2f2045a226384f9fb850d7ad40e0a
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 6-10/Level8.unity
+    guid: c5f8fae51f675d643bfb0ad38f46d2f7
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 6-10/Level9.unity
+    guid: 9c0ffda5e7cc9d148ad4dbf538961b05
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 6-10/Level10.unity
+    guid: 7defb92038a9f5f4da14af45513d12a9
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 11-15/Level11.unity
+    guid: 18343f99c94bb704fae0ba672c98861d
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 11-15/Level12.unity
+    guid: 5147edfec7732474dbf7cb35b1589073
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 11-15/Level13.unity
+    guid: 6c44b0e725549d64bb9bac5be35605cd
+  - enabled: 1
+    path: Assets/Scenes/Menu/Crediti.unity
+    guid: 3e6f070abcb3d634385131e6f1a091ea
+  - enabled: 1
+    path: Assets/Scenes/Livelli/Livelli 6-10/LevelDemo.unity
+    guid: 214ad7b176cbb7841a0785721fa13c89
+  m_configObjects: {}
